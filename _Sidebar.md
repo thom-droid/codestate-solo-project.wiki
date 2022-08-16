@@ -6,4 +6,4 @@
 
 - [[install]]
     - [[install#install]]
-= [link to repo](https://github.com/thom-droid/codestate-solo-project)
+= [link to repo](https://github.com/thom-droid/codestate-solo-project/wiki/Content)
